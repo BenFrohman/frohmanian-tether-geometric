@@ -1,5 +1,10 @@
 # The Frohmanian Tether on SDiff(𝕋³)
 
+[![Kernel certificate](https://github.com/BenFrohman/./actions/workflows/kernel-certificate.yml/badge.svg?branch=gateaux-pairing)](https://github.com/BenFrohman/./actions/workflows/kernel-certificate.yml) [![Layout and headers](https://github.com/BenFrohman/./actions/workflows/layout.yml/badge.svg?branch=gateaux-pairing)](https://github.com/BenFrohman/./actions/workflows/layout.yml) [![Lean header](https://github.com/BenFrohman/./actions/workflows/lean-header.yml/badge.svg?branch=gateaux-pairing)](https://github.com/BenFrohman/./actions/workflows/lean-header.yml) [![Lean build and axiom audit](https://github.com/BenFrohman/./actions/workflows/lean.yml/badge.svg?branch=gateaux-pairing)](https://github.com/BenFrohman/./actions/workflows/lean.yml) [![Paper build](https://github.com/BenFrohman/./actions/workflows/paper.yml/badge.svg?branch=gateaux-pairing)](https://github.com/BenFrohman/./actions/workflows/paper.yml) [![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE) [![ORCID](https://img.shields.io/badge/ORCID-0009--0006--7068--3718-brightgreen.svg)](https://orcid.org/0009-0006-7068-3718)
+
+Author: [Benjamin Stanley Frohman](https://orcid.org/0009-0006-7068-3718) (ORCID 0009-0006-7068-3718). Licensed under [Apache-2.0](LICENSE); see [NOTICE](NOTICE) and [CITATION.cff](CITATION.cff).
+
+
 ## Kernel certificate
 
 [certificates/CERTIFICATE.md](certificates/CERTIFICATE.md): commit `282f197`, `leanprover/lean4:v4.30.0-rc1`. `lake build` passes; the sorry/axiom scan finds 0 hits; **529 theorems depend only on `propext`, `Classical.choice`, `Quot.sound`**; 24 of 24 modules replayed through the kernel, 0 failures ([CI run](https://github.com/BenFrohman/frohmanian-tether-geometric/actions/runs/43937807777)).
