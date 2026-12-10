@@ -10,3 +10,22 @@ authors:
 version: 0.1.0
 date-released: 2026-11-04
 license: Apache-2.0
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.23971658
+    description: 'Zenodo concept DOI (all versions): A Tether That Holds Nothing: Energy-Null Metriplectic Corrections and the Vanishing Enstrophy Contribution on T^3'
+  - type: doi
+    value: 10.5281/zenodo.24489575
+    description: 'Zenodo current version 1.1.0 (2026-11-23): A Tether That Holds Nothing: Energy-Null Metriplectic Corrections and the Vanishing Enstrophy Contribution on T^3'
+  - type: doi
+    value: 10.5281/zenodo.23956935
+    description: 'Zenodo concept DOI (all versions): The Frohmanian Tether on SDiff(𝕋³): A Metriplectic Correction, Its Conditional Canonicity, and an Obstruction to Damping'
+  - type: doi
+    value: 10.5281/zenodo.23990195
+    description: 'Zenodo current version 4 (2026-11-05): The Frohmanian Tether on SDiff(𝕋³): A Metriplectic Correction, Its Conditional Canonicity, and an Obstruction to Damping'
+  - type: doi
+    value: 10.5281/zenodo.23972419
+    description: 'Zenodo concept DOI (all versions): Vorticity-Direction Regularity Criteria and the Projection Gap of the Frohmanian Tether: A Conditional Note'
+  - type: doi
+    value: 10.5281/zenodo.23972420
+    description: 'Zenodo current version (2026-11-05): Vorticity-Direction Regularity Criteria and the Projection Gap of the Frohmanian Tether: A Conditional Note'
