@@ -5,6 +5,17 @@
 Author: [Benjamin Stanley Frohman](https://orcid.org/0009-0006-7068-3718) (ORCID 0009-0006-7068-3718). Licensed under [Apache-2.0](LICENSE); see [NOTICE](NOTICE) and [CITATION.cff](CITATION.cff).
 
 
+## Current official CI kernel certificate
+
+[certificates/kernel-certificate-run48288413612-572e8be8/](certificates/kernel-certificate-run48288413612-572e8be8/) holds the unmodified CI artifact from [run 48288413612](https://github.com/BenFrohman/frohmanian-tether-geometric/actions/runs/48288413612) on commit `572e8be8` (gateaux-pairing), whose Lean sources match this branch. Quoted from its files:
+- `lean-toolchain: leanprover/lean4:v4.30.0-rc1`
+- `Build completed successfully (2714 jobs).`
+- `RESULT: 0 hits`
+- `AUDIT PASS: 529 theorems in 22 modules depend only on propext, Classical.choice, Quot.sound (or on no axioms)`
+- `RESULT: 24 of 24 modules replayed through the kernel, 0 failures`
+
+The earlier certificate files in `certificates/` (run 43937807777) are kept unchanged as history.
+
 ## Kernel certificate
 
 [certificates/CERTIFICATE.md](certificates/CERTIFICATE.md): commit `282f197`, `leanprover/lean4:v4.30.0-rc1`. `lake build` passes; the sorry/axiom scan finds 0 hits; **529 theorems depend only on `propext`, `Classical.choice`, `Quot.sound`**; 24 of 24 modules replayed through the kernel, 0 failures ([CI run](https://github.com/BenFrohman/frohmanian-tether-geometric/actions/runs/43937807777)).
@@ -77,3 +88,11 @@ Code is licensed under Apache 2.0 (see `LICENSE`). The note *A Tether That Holds
 ## Copyright
 
 © 2026 Benjamin Stanley Frohman.
+
+## Zenodo records: current versions
+
+Zenodo records cited above or linking to this repository, with their concept DOI and the current version on Zenodo. Version DOIs cited elsewhere in this README for a specific earlier version are left as they were.
+
+- A Tether That Holds Nothing: Energy-Null Metriplectic Corrections and the Vanishing Enstrophy Contribution on T^3: concept DOI (all versions) [10.5281/zenodo.23971658](https://doi.org/10.5281/zenodo.23971658); current version 1.1.0 (2026-11-23) [10.5281/zenodo.24489575](https://doi.org/10.5281/zenodo.24489575).
+- The Frohmanian Tether on SDiff(𝕋³): A Metriplectic Correction, Its Conditional Canonicity, and an Obstruction to Damping: concept DOI (all versions) [10.5281/zenodo.23956935](https://doi.org/10.5281/zenodo.23956935); current version 4 (2026-11-05) [10.5281/zenodo.23990195](https://doi.org/10.5281/zenodo.23990195).
+- Vorticity-Direction Regularity Criteria and the Projection Gap of the Frohmanian Tether: A Conditional Note: concept DOI (all versions) [10.5281/zenodo.23972419](https://doi.org/10.5281/zenodo.23972419); current version (2026-11-05) [10.5281/zenodo.23972420](https://doi.org/10.5281/zenodo.23972420).
