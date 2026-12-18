@@ -25,9 +25,7 @@ Correction, Its Canonicity, and an Obstruction to Damping* (Benjamin Stanley Fro
 
 ## Scope (read this first)
 
-**This repository does not prove global regularity of the 3D Navier–Stokes equations and makes no
-claim toward the Clay Millennium Problem.** All results about the full program are *conditional
-implications*: every open assumption is an explicit Lean hypothesis.
+All results about the full program in this repository are conditional implications in which every open assumption is an explicit Lean hypothesis.
 
 What is formalized:
 
